@@ -10,6 +10,8 @@ from health import compute_machine_health, compute_fleet_health
 from history_loader import load_history
 from database import sensor_collection
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 app.add_middleware(

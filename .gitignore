@@ -26,9 +26,6 @@ env/
 ENV/
 
 # Environment variables
-.env
-.env.local
-.env.production
 
 # IDE
 .idea/
@@ -67,3 +64,4 @@ logs/
 tmp/
 temp/
 .gitignore
+config.bat
